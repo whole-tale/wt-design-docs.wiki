@@ -14,3 +14,38 @@ The "many files" used in the tests consist of a structure with 50 sub-directorie
 The results:
 
 ## Recursive copy
+
+    cp -r ...
+
+<img src="https://github.com/whole-tale/wt-design-docs/blob/homefs-design/misc/webdav-performance-plots/Recursive%20Copy.png" width="400"/>
+
+## Recursive Listing
+
+    ls -lR
+
+<img src="https://github.com/whole-tale/wt-design-docs/blob/homefs-design/misc/webdav-performance-plots/Recursive%20Listing.png" width="400"/>
+
+
+## Recursive delete
+
+    rm -rf ...
+
+<img src="https://github.com/whole-tale/wt-design-docs/blob/homefs-design/misc/webdav-performance-plots/Recursive%20Delete.png" width="400"/>
+
+## File copy (256M)
+
+This is from local to webdav mount
+
+<img src="https://github.com/whole-tale/wt-design-docs/blob/homefs-design/misc/webdav-performance-plots/256M%20Copy.png" width="400"/>
+
+## File copy (1G)
+
+<img src="https://github.com/whole-tale/wt-design-docs/blob/homefs-design/misc/webdav-performance-plots/1G%20Copy.png" width="400"/>
+
+## Notebook Eval
+
+    jupyter nbconvert --to notebook --execute ...
+
+The notebook has some code that loads a bunch of data files that are stored in the same directory as the notebook (so webdav). Jupyter's configuration directory is set to the webdav mount.
+
+<img src="https://github.com/whole-tale/wt-design-docs/blob/homefs-design/misc/webdav-performance-plots/Notebook%20Eval.png" width="400"/>
